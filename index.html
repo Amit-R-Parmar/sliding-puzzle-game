@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sliding Puzzle Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-wrapper">
+        <div class="game-container">
+            <h1>Sliding Puzzle Game</h1>
+            <p class="subtitle">Arrange numbers 1-15 in order</p>
+            
+            <div class="timer-box">
+                <span class="timer-label">Time:</span>
+                <span class="timer" id="timer">00:00</span>
+            </div>
+            
+            <div class="game-board" id="gameBoard"></div>
+            
+            <div class="controls">
+                <button id="resetBtn" class="reset-button">Start Game</button>
+            </div>
+            
+            <div class="status" id="status"></div>
+        </div>
+
+        <div class="leaderboard-container">
+            <h2>🏆 Leaderboard</h2>
+            <div class="leaderboard" id="leaderboard">
+                <p class="empty-board">No scores yet</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="celebration" id="celebration">
+        <div class="fireworks"></div>
+        <div class="completion-message">
+            <h2>🎉 Puzzle Completed! 🎉</h2>
+            <p id="completionTime"></p>
+        </div>
+    </div>
+
+    <div class="name-dialog-overlay" id="nameDialogOverlay">
+        <div class="name-dialog">
+            <div class="dialog-header">
+                <h3>Save Your Score</h3>
+                <button class="dialog-close" id="dialogClose">&times;</button>
+            </div>
+            <div class="dialog-body">
+                <p>Enter your name to save your score:</p>
+                <input type="text" id="playerNameInput" class="name-input" placeholder="Your name" maxlength="20">
+            </div>
+            <div class="dialog-footer">
+                <button id="cancelBtn" class="btn-cancel">Skip</button>
+                <button id="submitBtn" class="btn-submit">Save Score</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
